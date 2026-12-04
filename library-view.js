@@ -168,6 +168,8 @@
         '</div>';
     }
 
+    var firstStoryId = stories[0] ? stories[0].id : '';
+
     container.innerHTML =
       '<div class="container">' +
         '<section class="hero-banner">' +
@@ -180,7 +182,7 @@
               '<h1 class="hero-title">Đọc truyện tranh hay, <span class="highlight">bật thử thách ngay!</span></h1>' +
               '<p class="hero-desc">Hỗ trợ song song 2 dạng truyện: <strong>Bong bóng chat tương tác từng nhịp</strong> trên tranh không chữ và <strong>Ảnh có sẵn lời thoại</strong>, kèm câu hỏi trắc nghiệm, sắp xếp hình ảnh và Góc Giải Mã kỹ năng.</p>' +
               '<div class="hero-actions">' +
-                '<button type="button" class="btn btn-primary" data-read-story="' + esc(stories[0] ? stories[0].id : '') + '">🚀 Đọc truyện mẫu ngay</button>' +
+                '<button type="button" class="btn btn-primary" data-read-story="' + esc(firstStoryId) + '"' + (!firstStoryId ? ' disabled' : '') + '>🚀 Đọc truyện mẫu ngay</button>' +
                 '<button type="button" class="btn btn-sun" data-open-arena-all>🎮 Đấu trường kỹ năng</button>' +
                 '<button type="button" class="btn btn-coral" data-go-publish>✨ Đăng truyện mới</button>' +
               '</div>' +
@@ -304,3 +306,6 @@
     render: render
   };
 })(window);
+```[cite: 6]
+
+Bạn còn muốn gửi file nào nữa không (ví dụ `js/ui/quiz-widget.js`, `js/services/db.js` hay `js/app.js`)?
