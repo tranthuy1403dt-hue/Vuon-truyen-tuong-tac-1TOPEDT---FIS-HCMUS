@@ -757,7 +757,7 @@
    * Nạp từ thư mục images/bao-ve-ban-than/: bìa -00.jpg và trang-01.jpg -> trang-15.jpg
    * ============================================================================ */
   var pageFiles = [
-    { filename: 'bao-ve-ban-than/bìa -00.jpg', title: 'Trang bìa: Cơ thể của bạn – Quyền của bạn' },
+    { filename: 'bao-ve-ban-than/bìa-00.jpg', title: 'Trang bìa: Cơ thể của bạn – Quyền của bạn' },
     { filename: 'bao-ve-ban-than/trang-01.jpg', title: 'Trang 1: Chiếc áo chật và những ngượng ngùng' },
     { filename: 'bao-ve-ban-than/trang-02.jpg', title: 'Trang 2: Ranh giới vô hình' },
     { filename: 'bao-ve-ban-than/trang-03.jpg', title: 'Trang 3: Quy tắc đồ bơi (Vùng riêng tư)' },
@@ -795,8 +795,8 @@
     category: 'life-skills',
     description:
       'Đồng hành cùng hai bạn học sinh THCS Minh và An khám phá những thay đổi kỳ diệu của tuổi dậy thì, xây dựng "Vòng tròn an toàn", nhận diện cạm bẫy ngoài đời lẫn trên mạng, và làm chủ Quy tắc 3 bước HÉT - CHẠY - KỂ cùng Tổng đài 111.',
-    coverFilename: 'bao-ve-ban-than/bìa -00.jpg',
-    coverUrl: encodeImagePath('bao-ve-ban-than/bìa -00.jpg'),
+    coverFilename: 'bao-ve-ban-than/bìa-00.jpg',
+    coverUrl: encodeImagePath('bao-ve-ban-than/bìa-00.jpg'),
     totalContentPages: 15,
     pages: pages,
     completionBadge: {
