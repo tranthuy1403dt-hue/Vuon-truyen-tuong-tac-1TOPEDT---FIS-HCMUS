@@ -6,12 +6,12 @@
 
   /* ============================================================================
    * BỘ TRUYỆN MẪU LOẠI 1: Ảnh không chữ + Bong bóng chat động trên web
-   * Nạp từ thư mục images/cai-mun-nho-cua-vy/: bìa-00.jpg và trang-01.jpg -> trang-22.jpg
+   * Nạp từ thư mục image-2/: bìa-00.jpg và trang-01.jpg -> trang-22.jpg
    * ============================================================================ */
   var vyPageDefs = [
-    { filename: 'cai-mun-nho-cua-vy/bìa-00.jpg', title: 'Trang bìa: Cái Mụn Nhỏ Của Vy', bubbles: [] },
+    { filename: 'image-2/bìa-00.jpg', title: 'Trang bìa: Cái Mụn Nhỏ Của Vy', bubbles: [] },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-01.jpg',
+      filename: 'image-2/trang-01.jpg',
       title: 'Trang 1: Phát hiện bất ngờ trước gương',
       bubbles: [
         {
@@ -39,7 +39,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-02.jpg',
+      filename: 'image-2/trang-02.jpg',
       title: 'Trang 2: Tiết trải nghiệm ngoài vườn hoa',
       bubbles: [
         {
@@ -67,7 +67,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-03.jpg',
+      filename: 'image-2/trang-03.jpg',
       title: 'Trang 3: Ánh mắt tinh ý của cô Lan',
       bubbles: [
         {
@@ -95,7 +95,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-04.jpg',
+      filename: 'image-2/trang-04.jpg',
       title: 'Trang 4: Lời hỏi thăm dịu dàng',
       bubbles: [
         {
@@ -123,7 +123,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-05.jpg',
+      filename: 'image-2/trang-05.jpg',
       title: 'Trang 5: Góc ghế đá tâm sự',
       bubbles: [
         {
@@ -151,7 +151,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-06.jpg',
+      filename: 'image-2/trang-06.jpg',
       title: 'Trang 6: Chia sẻ nỗi lo tuổi dậy thì',
       bubbles: [
         {
@@ -179,7 +179,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-07.jpg',
+      filename: 'image-2/trang-07.jpg',
       title: 'Trang 7: Thí nghiệm bình tưới hoa',
       bubbles: [
         {
@@ -207,7 +207,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-08.jpg',
+      filename: 'image-2/trang-08.jpg',
       title: 'Trang 8: Quan sát chiếc nắp đục lỗ',
       bubbles: [
         {
@@ -235,7 +235,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-09.jpg',
+      filename: 'image-2/trang-09.jpg',
       title: 'Trang 9: Phép so sánh với lỗ chân lông',
       bubbles: [
         {
@@ -252,7 +252,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-10.jpg',
+      filename: 'image-2/trang-10.jpg',
       title: 'Trang 10: Dòng nước thông thoáng',
       bubbles: [
         {
@@ -280,7 +280,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-11.jpg',
+      filename: 'image-2/trang-11.jpg',
       title: 'Trang 11: Câu hỏi gợi mở của cô Lan',
       bubbles: [
         {
@@ -308,7 +308,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-12.jpg',
+      filename: 'image-2/trang-12.jpg',
       title: 'Trang 12: Nắm đất tượng trưng cho bụi bẩn',
       bubbles: [
         {
@@ -325,7 +325,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-13.jpg',
+      filename: 'image-2/trang-13.jpg',
       title: 'Trang 13: Khi lỗ nhỏ bị phủ kín',
       bubbles: [
         {
@@ -353,7 +353,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-14.jpg',
+      filename: 'image-2/trang-14.jpg',
       title: 'Trang 14: Hiện tượng "tắc đường"',
       bubbles: [
         {
@@ -381,7 +381,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-15.jpg',
+      filename: 'image-2/trang-15.jpg',
       title: 'Trang 15: Giải mã nguyên nhân gây mụn',
       bubbles: [
         {
@@ -409,7 +409,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-16.jpg',
+      filename: 'image-2/trang-16.jpg',
       title: 'Trang 16: Suy nghĩ nảy ra trong đầu Vy',
       bubbles: [
         {
@@ -437,7 +437,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-17.jpg',
+      filename: 'image-2/trang-17.jpg',
       title: 'Trang 17: Ý định lấy tay ấn sạch nắp bình',
       bubbles: [
         {
@@ -465,7 +465,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-18.jpg',
+      filename: 'image-2/trang-18.jpg',
       title: 'Trang 18: Bài học khi dùng tay ấn mạnh',
       bubbles: [
         {
@@ -493,7 +493,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-19.jpg',
+      filename: 'image-2/trang-19.jpg',
       title: 'Trang 19: Vì sao không được tự ý nặn mụn',
       bubbles: [
         {
@@ -521,7 +521,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-20.jpg',
+      filename: 'image-2/trang-20.jpg',
       title: 'Trang 20: Nguyên tắc chăm sóc da khoa học',
       bubbles: [
         {
@@ -549,7 +549,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-21.jpg',
+      filename: 'image-2/trang-21.jpg',
       title: 'Trang 21: Ghi nhớ bí quyết tự tin',
       bubbles: [
         {
@@ -577,7 +577,7 @@
       ]
     },
     {
-      filename: 'cai-mun-nho-cua-vy/trang-22.jpg',
+      filename: 'image-2/trang-22.jpg',
       title: 'Trang 22: Nụ cười rạng rỡ của Vy',
       bubbles: [
         {
@@ -627,8 +627,8 @@
     category: 'life-skills',
     description:
       'Sáng sớm soi gương, Vy bỗng phát hiện một nốt mụn đỏ trên mũi và trở nên rụt rè trong giờ trải nghiệm. Nhờ thí nghiệm bình tưới cây đầy thú vị của cô Lan, Vy khám phá ra bí mật của lỗ chân lông, lý do không được tự ý nặn mụn và học cách yêu thương làn da tuổi dậy thì.',
-    coverFilename: 'cai-mun-nho-cua-vy/bìa-00.jpg',
-    coverUrl: encodeImagePath('cai-mun-nho-cua-vy/bìa-00.jpg'),
+    coverFilename: 'image-2/bìa-00.jpg',
+    coverUrl: encodeImagePath('image-2/bìa-00.jpg'),
     totalContentPages: 22,
     pages: vyPages,
     completionBadge: {
@@ -754,25 +754,25 @@
 
   /* ============================================================================
    * BỘ TRUYỆN MẪU LOẠI 2: Ảnh đã có sẵn lời thoại/bong bóng trên tranh
-   * Nạp từ thư mục images/bao-ve-ban-than/: bìa -00.jpg và trang-01.jpg -> trang-15.jpg
+   * Nạp từ thư mục image/: bìa -00.jpg và trang-01.jpg -> trang-15.jpg
    * ============================================================================ */
   var pageFiles = [
-    { filename: 'bao-ve-ban-than/bìa -00.jpg', title: 'Trang bìa: Cơ thể của bạn – Quyền của bạn' },
-    { filename: 'bao-ve-ban-than/trang-01.jpg', title: 'Trang 1: Chiếc áo chật và những ngượng ngùng' },
-    { filename: 'bao-ve-ban-than/trang-02.jpg', title: 'Trang 2: Ranh giới vô hình' },
-    { filename: 'bao-ve-ban-than/trang-03.jpg', title: 'Trang 3: Quy tắc đồ bơi (Vùng riêng tư)' },
-    { filename: 'bao-ve-ban-than/trang-04.jpg', title: 'Trang 4: Phân biệt "đụng chạm an toàn" và "không an toàn"' },
-    { filename: 'bao-ve-ban-than/trang-05.jpg', title: 'Trang 5: Chiếc bẫy của sự "thấu hiểu"' },
-    { filename: 'bao-ve-ban-than/trang-06.jpg', title: 'Trang 6: Cái bẫy mang tên "Quà tặng và sự giúp đỡ"' },
-    { filename: 'bao-ve-ban-than/trang-07.jpg', title: 'Trang 7: Kẻ săn mồi sau màn hình' },
-    { filename: 'bao-ve-ban-than/trang-08.jpg', title: 'Trang 8: Áp lực từ "sự tò mò" của bạn bè' },
-    { filename: 'bao-ve-ban-than/trang-09.jpg', title: 'Trang 9: Ranh giới trong tình cảm gà bông' },
-    { filename: 'bao-ve-ban-than/trang-10.jpg', title: 'Trang 10: Khi kẻ xâm hại là người quen' },
-    { filename: 'bao-ve-ban-than/trang-11.jpg', title: 'Trang 11: Quy tắc 3 bước: HÉT - CHẠY - KỂ' },
-    { filename: 'bao-ve-ban-than/trang-12.jpg', title: 'Trang 12: Tìm kiếm "Người lớn tin cậy"' },
-    { filename: 'bao-ve-ban-than/trang-13.jpg', title: 'Trang 13: Mạng lưới bảo vệ quanh ta' },
-    { filename: 'bao-ve-ban-than/trang-14.jpg', title: 'Trang 14: Yêu thương cơ thể đang lớn' },
-    { filename: 'bao-ve-ban-than/trang-15.jpg', title: 'Trang 15: Lời nhắn gửi cuối sách' }
+    { filename: 'image/bìa -00.jpg', title: 'Trang bìa: Cơ thể của bạn – Quyền của bạn' },
+    { filename: 'image/trang-01.jpg', title: 'Trang 1: Chiếc áo chật và những ngượng ngùng' },
+    { filename: 'image/trang-02.jpg', title: 'Trang 2: Ranh giới vô hình' },
+    { filename: 'image/trang-03.jpg', title: 'Trang 3: Quy tắc đồ bơi (Vùng riêng tư)' },
+    { filename: 'image/trang-04.jpg', title: 'Trang 4: Phân biệt "đụng chạm an toàn" và "không an toàn"' },
+    { filename: 'image/trang-05.jpg', title: 'Trang 5: Chiếc bẫy của sự "thấu hiểu"' },
+    { filename: 'image/trang-06.jpg', title: 'Trang 6: Cái bẫy mang tên "Quà tặng và sự giúp đỡ"' },
+    { filename: 'image/trang-07.jpg', title: 'Trang 7: Kẻ săn mồi sau màn hình' },
+    { filename: 'image/trang-08.jpg', title: 'Trang 8: Áp lực từ "sự tò mò" của bạn bè' },
+    { filename: 'image/trang-09.jpg', title: 'Trang 9: Ranh giới trong tình cảm gà bông' },
+    { filename: 'image/trang-10.jpg', title: 'Trang 10: Khi kẻ xâm hại là người quen' },
+    { filename: 'image/trang-11.jpg', title: 'Trang 11: Quy tắc 3 bước: HÉT - CHẠY - KỂ' },
+    { filename: 'image/trang-12.jpg', title: 'Trang 12: Tìm kiếm "Người lớn tin cậy"' },
+    { filename: 'image/trang-13.jpg', title: 'Trang 13: Mạng lưới bảo vệ quanh ta' },
+    { filename: 'image/trang-14.jpg', title: 'Trang 14: Yêu thương cơ thể đang lớn' },
+    { filename: 'image/trang-15.jpg', title: 'Trang 15: Lời nhắn gửi cuối sách' }
   ];
 
   var pages = pageFiles.map(function (item, idx) {
@@ -795,8 +795,8 @@
     category: 'life-skills',
     description:
       'Đồng hành cùng hai bạn học sinh THCS Minh và An khám phá những thay đổi kỳ diệu của tuổi dậy thì, xây dựng "Vòng tròn an toàn", nhận diện cạm bẫy ngoài đời lẫn trên mạng, và làm chủ Quy tắc 3 bước HÉT - CHẠY - KỂ cùng Tổng đài 111.',
-    coverFilename: 'bao-ve-ban-than/bìa -00.jpg',
-    coverUrl: encodeImagePath('bao-ve-ban-than/bìa -00.jpg'),
+    coverFilename: 'image/bìa -00.jpg',
+    coverUrl: encodeImagePath('image/bìa -00.jpg'),
     totalContentPages: 15,
     pages: pages,
     completionBadge: {
