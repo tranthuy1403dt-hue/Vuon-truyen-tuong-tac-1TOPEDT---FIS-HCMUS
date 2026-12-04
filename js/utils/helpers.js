@@ -55,7 +55,7 @@
     var encoded = clean.split('/').map(function (seg) {
       return encodeURIComponent(seg);
     }).join('/');
-    return 'images/' + encoded;
+    return encoded;
   }
 
   function stripVietnameseTones(str) {
