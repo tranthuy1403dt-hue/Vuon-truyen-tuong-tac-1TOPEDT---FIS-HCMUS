@@ -48,14 +48,26 @@
   }
 
   function encodeImagePath(pathStr) {
-    var clean = String(pathStr || '').replace(/\\/g, '/').replace(/^\/+/, '');
+    var raw = String(pathStr || '').trim();
+    if (!raw) return '';
+    if (/^(https?:|data:|blob:)/i.test(raw)) {
+      return raw;
+    }
+
+    var clean = raw.replace(/\\/g, '/').replace(/^\/+/, '');
     if (typeof clean.normalize === 'function') {
       clean = clean.normalize('NFC');
     }
+
     var encoded = clean.split('/').map(function (seg) {
       return encodeURIComponent(seg);
     }).join('/');
-    return 'images/' + encoded;
+
+    if (/^(image|image-2|images)\//i.test(clean)) {
+      return encoded;
+    }
+
+    return 'image/' + encoded;
   }
 
   function stripVietnameseTones(str) {
